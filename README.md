@@ -1,5 +1,7 @@
 # Green Source — Agmarket (All India) कांदा भाव automation
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=india-onion-prices)
+
 n8n शिवाय, पूर्णपणे GitHub Actions वर.
 
 | Workflow | काय करतो | कधी |
