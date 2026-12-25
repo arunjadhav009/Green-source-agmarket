@@ -1,0 +1,290 @@
+﻿arrival_date,state,district,market,variety,grade,min_price,max_price,modal_price
+25/12/2026,Keralam,Kollam,Anchal Market,Small,Local,9700,9700,9700
+25/12/2026,Rajasthan,Hanumangarh,Rawatsar APMC,1st Sort,FAQ,1200,2400,1900
+25/12/2026,Tamil Nadu,Kallakurichi,Ulundurpet RM,Bellary,Local,3500,4000,3750
+25/12/2026,Tamil Nadu,Dharmapuri,Pennagaram(Uzhavar Sandhai ),Bellary,Local,4600,5000,4800
+25/12/2026,Tamil Nadu,Krishnagiri,Avallapalli(Uzhavar Sandhai ),Bellary,Local,3500,4000,3750
+25/12/2026,Tamil Nadu,Madurai,Usilampatti(Uzhavar Sandhai ),Bellary,Local,4000,4500,4250
+25/12/2026,Tamil Nadu,Thanjavur,Tirukattupalli(Uzhavar Sandhai ),Bellary,Local,4600,4600,4600
+25/12/2026,Tamil Nadu,Theni,Kambam(Uzhavar Sandhai ),Bellary,Local,4000,4000,4000
+25/12/2026,Tamil Nadu,Cuddalore,Vadalur(Uzhavar Sandhai ),Bellary,Local,3000,4000,3500
+25/12/2026,West Bengal,Bankura,Bishnupur(Bankura) APMC,Nasik,FAQ,2700,3100,3000
+25/12/2026,Tamil Nadu,Theni,Devaram(Uzhavar Sandhai ),Bellary,Local,4000,4000,4000
+25/12/2026,Tamil Nadu,Sivagangai,Sivagangai (Uzhavar Sandhai ),Bellary,Local,4500,5000,4750
+25/12/2026,Tamil Nadu,Thanjavur,Thanjavur(Uzhavar Sandhai ),Bellary,Local,4600,4600,4600
+25/12/2026,Tamil Nadu,Thiruchirappalli,Manapparai(Uzhavar Sandhai ),Bellary,Local,4000,5000,4500
+25/12/2026,Tamil Nadu,Virudhunagar,Rajapalayam(Uzhavar Sandhai ),Bellary,Local,4000,4500,4250
+25/12/2026,Tamil Nadu,Virudhunagar,Sathur(Uzhavar Sandhai ),Bellary,Local,4500,5000,4750
+25/12/2026,Tamil Nadu,Chengalpet,Nanganallur(Uzhavar Sandhai ),Bellary,Local,5000,5000,5000
+25/12/2026,Tamil Nadu,Chengalpet,Pallavaram(Uzhavar Sandhai ),Bellary,Local,3500,4000,3750
+25/12/2026,Tamil Nadu,Kannyiakumari,Myladi(Uzhavar Sandhai ),Bellary,Local,4500,5000,4750
+25/12/2026,Haryana,Fatehabad,Tohana(New Veg Market) APMC,Onion,FAQ,2000,3000,2500
+25/12/2026,Uttar Pradesh,Fatehpur,Fatehpur APMC,Other,FAQ,2500,2500,2500
+25/12/2026,Gujarat,Anand,"Anand(Veg,Yard,Anand) APMC",Onion,Grade B,1500,2500,2000
+25/12/2026,Gujarat,Mehsana,Mehsana(Mehsana Veg) APMC,Onion,Local,700,2300,1700
+25/12/2026,Gujarat,Bhavnagar,Bhavnagar APMC,Red,FAQ,1117,1117,1117
+25/12/2026,Maharashtra,Nashik,Lasalgaon(Niphad) ,Red,Local,841,1752,1650
+25/12/2026,Uttar Pradesh,Ghaziabad,Noida APMC,Other,FAQ,2200,2200,2200
+25/12/2026,Maharashtra,Nashik,Lasalgaon(Vinchur) ,Red,Local,600,2001,1650
+25/12/2026,Haryana,Panchkula,Panchkul(Kalka) APMC,Other,Grade A,5200,5600,5400
+25/12/2026,Maharashtra,Pune,APMC Khed ,Fursungi,Local,700,1800,1300
+25/12/2026,Maharashtra,Pune,Pune(Moshi) ,Local,Local,500,1500,1000
+25/12/2026,Tamil Nadu,Cuddalore,Viruthachalam(Uzhavar Sandhai ),Bellary,Local,2500,3000,2750
+25/12/2026,Maharashtra,Solapur,APMC Akluj ,Other,Local,600,3500,2500
+25/12/2026,West Bengal,Darjeeling,Karsiyang(Matigara) APMC,Nasik,FAQ,3600,3800,3700
+25/12/2026,Tamil Nadu,Vellore,Pallikonda(Uzhavar Sandhai),Bellary,Local,3500,3500,3500
+25/12/2026,Tamil Nadu,Tiruvarur,Mannargudi I(Uzhavar Sandhai ),Bellary,Local,6000,6000,6000
+25/12/2026,Tamil Nadu,Thiruvallur,Perambakkam(Uzhavar Sandhai ),Bellary,Local,5000,5000,5000
+25/12/2026,Punjab,Hoshiarpur,Mukerian APMC,Onion,Grade B,2200,2400,2300
+25/12/2026,Punjab,Ludhiana,Doraha APMC,Medium,Local,2400,2700,2600
+25/12/2026,Tamil Nadu,Erode,Sathiyamagalam(Uzhavar Sandhai ),Bellary,Local,4500,5000,4750
+25/12/2026,Assam,Kamrup,Pamohi(Garchuk) APMC,Onion,FAQ,3200,4000,3500
+25/12/2026,Tamil Nadu,Cuddalore,Chidambaram(Uzhavar Sandhai ),Bellary,Local,3000,3000,3000
+25/12/2026,Madhya Pradesh,Ujjain,Ujjain APMC,Onion,FAQ,650.17,1455.09,1455.09
+25/12/2026,Rajasthan,Jaipur,Bassi APMC,Other,Local,3000,3400,3200
+25/12/2026,Bihar,Madhubani,Madhubani APMC,Nasik,FAQ,2600,2800,2700
+25/12/2026,Madhya Pradesh,Mandsaur,Mandsaur APMC,Onion,FAQ,1291,1291,1291
+25/12/2026,Maharashtra,Ahilyanagar,APMC Rahata ,Other,Local,1000,2300,1600
+25/12/2026,Himachal Pradesh,Kangra,SMY Palampur,Onion,FAQ,2800,3000,2900
+25/12/2026,Haryana,Hissar,Hansi APMC,Other,FAQ,2500,3500,3000
+25/12/2026,Odisha,Kalahandi,Kesinga APMC,Local,Grade B,3200,3600,3400
+25/12/2026,Rajasthan,Hanumangarh,Sangriya APMC,Onion,Local,2400,3900,3400
+25/12/2026,Punjab,Patiala,Ghanaur APMC,Other,FAQ,2500,3500,3000
+25/12/2026,Punjab,Tarntaran,Tarantaran APMC,Other,Local,3700,3700,3700
+25/12/2026,Tamil Nadu,Dindigul,Chinnalapatti(Uzhavar Sandhai ),Bellary,Local,3000,4500,3750
+25/12/2026,Tamil Nadu,Kancheepuram,Kancheepuram(Uzhavar Sandhai ),Bellary,Local,3500,4000,3750
+25/12/2026,Tamil Nadu,Mayiladuthurai,Sirkali(Uzhavar Sandhai ),Bellary,Local,3000,4000,3500
+25/12/2026,Tamil Nadu,Thiruppur,Tiruppur (North) (Uzhavar Sandhai ),Bellary,Local,4500,5000,4750
+25/12/2026,Tamil Nadu,Thiruvannamalai,Chengam(Uzhavar Sandhai ),Bellary,Local,4200,5000,4600
+25/12/2026,Tamil Nadu,Thiruvannamalai,Vandavasi(Uzhavar Sandhai ),Bellary,Local,4000,5000,4500
+25/12/2026,Tamil Nadu,Pudukkottai,Gandarvakottai(Uzhavar Sandhai ),Bellary,Local,5000,6000,5500
+25/12/2026,Tamil Nadu,Sivagangai,Devakottai (Uzhavar Sandhai ),Bellary,Local,4600,5000,4800
+25/12/2026,Tamil Nadu,Thiruchirappalli,Lalgudi(Uzhavar Sandhai ),Bellary,Local,4000,5000,4500
+25/12/2026,Tamil Nadu,Virudhunagar,Sivakasi(Uzhavar Sandhai ),Bellary,Local,4000,5000,4500
+25/12/2026,Maharashtra,Ahilyanagar,APMC Karjat ,Local,Local,300,1800,1000
+25/12/2026,Gujarat,Morbi,Morbi APMC,Onion,FAQ,500,1800,1150
+25/12/2026,Gujarat,Junagarh,Visavadar APMC,Onion,FAQ,375,1005,690
+25/12/2026,Maharashtra,Nashik,Pimpalgaon Baswant(Saykheda) ,Red,Local,651,1661,1540
+25/12/2026,Maharashtra,Pune,APMC Pune ,Local,Local,1000,2500,1750
+25/12/2026,Uttar Pradesh,Etawah,Etawah APMC,Other,FAQ,2501,2501,2501
+25/12/2026,Maharashtra,Solapur,APMC Solapur ,Red,Local,200,2800,1280
+25/12/2026,Maharashtra,Solapur,APMC Mangal Wedha ,Local,Local,400,2500,1820
+25/12/2026,Tamil Nadu,Pudukkottai,Pudukottai(Uzhavar Sandhai ),Bellary,Local,4000,5000,4500
+25/12/2026,Tamil Nadu,Theni,Andipatti(Uzhavar Sandhai ),Bellary,Local,3800,4000,3900
+25/12/2026,Tamil Nadu,Madurai,Thirumangalam(Uzhavar Sandhai ),Bellary,Local,3500,4500,4000
+25/12/2026,Bihar,Muzaffarpur,Bhagwanpur Mandi APMC,Medium,Grade B,3100,3300,3200
+25/12/2026,Punjab,Bhatinda,Raman APMC,Other,Medium,2060,3010,2560
+25/12/2026,Tamil Nadu,Salem,Athur(Uzhavar Sandhai ),Bellary,Local,4500,5000,4750
+25/12/2026,Tamil Nadu,Theni,Periyakulam(Uzhavar Sandhai ),Bellary,Local,3800,4000,3900
+25/12/2026,Rajasthan,Rajsamand,Rajsamand APMC,Onion,FAQ,1500,2500,2000
+25/12/2026,Haryana,Kaithal,Siwan APMC,Other,FAQ,3300,3500,3400
+25/12/2026,Maharashtra,Mumbai,Mumbai-Onion & Potato Market ,Other,Local,1200,2100,1650
+25/12/2026,Tamil Nadu,Pudukkottai,Ponnamaravathi(Uzhavar Sandhai),Bellary,Local,5500,6000,5750
+25/12/2026,Tamil Nadu,Pudukkottai,Viralimalai(Uzhavar Sandhai ),Bellary,Local,4500,5000,4750
+25/12/2026,Tamil Nadu,Thiruvannamalai,Polur(Uzhavar Sandhai ),Bellary,Local,4200,5000,4600
+25/12/2026,Tamil Nadu,Thiruvannamalai,Tiruvannamalai(Uzhavar Sandhai ),Bellary,Local,4000,5000,4500
+25/12/2026,Tamil Nadu,Thoothukudi,Kovilpatti(Uzhavar Sandhai ),Bellary,Local,10000,11000,10500
+25/12/2026,Gujarat,Bhavnagar,Mahuva(Station Road) APMC,Red,FAQ,750,1805,1278
+25/12/2026,Odisha,Sundergarh,Sargipali APMC,Other,FAQ,3000,3500,3200
+25/12/2026,Uttar Pradesh,Sant Kabir Nagar,Khalilabad APMC,Other,FAQ,2500,2500,2500
+25/12/2026,Tamil Nadu,Coimbatore,Singanallur(Uzhavar Sandhai ),Bellary,Local,3000,3600,3300
+25/12/2026,Odisha,Bhadrak,Chandabali APMC,Other,Grade Range-2,3500,3800,3670
+25/12/2026,Telangana,Hyderabad,Mahboob Manison APMC,2nd Sort,Small,500,2000,1800
+25/12/2026,Madhya Pradesh,Morena,Morena APMC,Red,Non-FAQ,800,800,800
+25/12/2026,Tamil Nadu,Kannyiakumari,Vadaseri RM,Bellary,Local,4800,5000,4900
+25/12/2026,Tamil Nadu,The Nilgiris,Coonoor(Uzhavar Sandhai ),Bellary,Local,3800,4400,4100
+25/12/2026,Uttarakhand,Dehradoon,Vikasnagar APMC,Other,FAQ,1200,1400,1400
+25/12/2026,Himachal Pradesh,Una,SMY Takarla,Onion,FAQ,2800,3000,2900
+25/12/2026,Telangana,Medchal Malkajgiri,"Kukatpally,RBZ",1st Sort,Local,2000,2000,2000
+25/12/2026,West Bengal,Malda,Gajol APMC,Nasik,FAQ,3500,3700,3600
+25/12/2026,Tamil Nadu,Thiruchirappalli,Thuraiyur RM,Bellary,Local,4000,5000,4500
+25/12/2026,Tamil Nadu,Thiruppur,Tiruppur (South) (Uzhavar Sandhai ),Bellary,Local,3000,4000,3500
+25/12/2026,Tamil Nadu,Erode,Perundurai(Uzhavar Sandhai ),Bellary,Local,3800,4200,4000
+25/12/2026,Tamil Nadu,Dharmapuri,Dharmapuri(Uzhavar Sandhai ),Bellary,Local,3400,3600,3500
+25/12/2026,Tamil Nadu,Dharmapuri,Palacode(Uzhavar Sandhai ),Bellary,Local,3800,4000,3900
+25/12/2026,Tamil Nadu,Krishnagiri,Hosur(Uzhavar Sandhai ),Bellary,Local,3500,4000,3750
+25/12/2026,Tamil Nadu,Madurai,Anaiyur(Uzhavar Sandhai ),Bellary,Local,4000,4500,4250
+25/12/2026,Tamil Nadu,Namakkal,Kumarapalayam(Uzhavar Sandhai ),Bellary,Local,5300,5500,5400
+25/12/2026,Tamil Nadu,Ranipet,Arcot(Uzhavar Sandhai ),Bellary,Local,4000,4000,4000
+25/12/2026,Tamil Nadu,Ranipet,Ranipettai(Uzhavar Sandhai ),Bellary,Local,3000,4000,3500
+25/12/2026,Tamil Nadu,Salem,Thathakapatti(Uzhavar Sandhai ),Bellary,Local,4000,5000,4500
+25/12/2026,Tamil Nadu,Theni,Chinnamanur(Uzhavar Sandhai ),Bellary,Local,4000,4000,4000
+25/12/2026,Maharashtra,Ahilyanagar,APMC Sangamner ,Red,Local,300,2300,1300
+25/12/2026,Tamil Nadu,Tirunelveli,Palayamkottai(Uzhavar Sandhai ),Bellary,Local,3500,4000,3750
+25/12/2026,Tamil Nadu,Thiruvannamalai,Tamarainagar(Uzhavar Sandhai ),Bellary,Local,3800,4400,4100
+25/12/2026,Tamil Nadu,Coimbatore,Sulur(Uzhavar Sandhai ),Bellary,Local,3000,3600,3300
+25/12/2026,Tamil Nadu,Cuddalore,Panruti(Uzhavar Sandhai ),Bellary,Local,3000,3000,3000
+25/12/2026,Tamil Nadu,Salem,Edapadi (Uzhavar Sandhai ),Bellary,Local,4000,5000,4500
+25/12/2026,Tamil Nadu,Salem,Elampillai(Uzhavar Sandhai ),Bellary,Local,4000,5000,4500
+25/12/2026,Tamil Nadu,Sivagangai,Karaikudi(Uzhavar Sandhai ),Bellary,Local,4500,5000,4750
+25/12/2026,Tamil Nadu,Thiruchirappalli,Thiruverumbur(Uzhavar Sandhai ),Bellary,Local,4600,4600,4600
+25/12/2026,Tamil Nadu,Chengalpet,Medavakkam(Uzhavar Sandhai ),Bellary,Local,5000,5000,5000
+25/12/2026,Tamil Nadu,Chengalpet,Jameenrayapettai(Uzhavar Sandhai ),Bellary,Local,3500,4000,3750
+25/12/2026,Maharashtra,Jalgaon,APMC Bhusaval ,Red,Local,1000,1500,1200
+25/12/2026,Tamil Nadu,Thiruppur,Udumalpettai RM,Bellary,Local,4000,4500,4250
+25/12/2026,Gujarat,Banaskanth,Deesa(Deesa Veg Yard) APMC,Other,FAQ,1500,2000,1750
+25/12/2026,Maharashtra,Nashik,APMC Manmad ,Red,Local,400,1886,1500
+25/12/2026,Maharashtra,Pune,Khed(Chakan) ,Other,Local,1200,2000,1500
+25/12/2026,Assam,Hailakandi,Harbartganj Daily Market APMC,Onion,FAQ,3000,3500,3200
+25/12/2026,Gujarat,Navsari,Bilimora APMC,Nasik,FAQ,1300,2250,1800
+25/12/2026,Tamil Nadu,Vellore,Katpadi (Uzhavar Sandhai ),Bellary,Local,3500,3500,3500
+25/12/2026,Tamil Nadu,Karur,Gandhigramam(Uzhavar Sandhai),Bellary,Local,3500,4500,4000
+25/12/2026,Tamil Nadu,Vellore,Perampet(Uzhavar Sandhai),Bellary,Local,4000,4000,4000
+25/12/2026,Tamil Nadu,Kallakurichi,Kallakurichi(Uzhavar Sandhai ),Bellary,Local,4500,4500,4500
+25/12/2026,Tamil Nadu,Thirupathur,Natrampalli(Uzhavar Sandhai ),Bellary,Local,4500,5000,4750
+25/12/2026,Tamil Nadu,Dindigul,Batlagundu(Uzhavar Sandhai ),Bellary,Local,4000,4500,4250
+25/12/2026,Haryana,Faridabad,"New Grain Market , Faridabad APMC",Onion,Local,700,2000,1350
+25/12/2026,Uttar Pradesh,Hardoi,Hardoi APMC,Other,FAQ,1700,1700,1700
+25/12/2026,Tamil Nadu,Pudukkottai,Alangudi(Uzhavar Sandhai ),Bellary,Local,5500,6000,5750
+25/12/2026,Tamil Nadu,Thiruvannamalai,Arani(Uzhavar Sandhai ),Bellary,Local,4000,5000,4500
+25/12/2026,Tamil Nadu,Tiruvarur,Mannargudi II(Uzhavar Sandhai ),Bellary,Local,6000,6000,6000
+25/12/2026,Tamil Nadu,Vellore,Gudiyatham(Uzhavar Sandhai ),Bellary,Local,4000,4000,4000
+25/12/2026,Tamil Nadu,Vellore,Kahithapattarai(Uzhavar Sandhai ),Bellary,Local,3600,3600,3600
+25/12/2026,Tamil Nadu,Villupuram,Villupuram(Uzhavar Sandhai ),Bellary,Local,5000,5000,5000
+25/12/2026,Haryana,Rewari,Rewari APMC,Medium,Medium,2000,4000,3000
+25/12/2026,Gujarat,Bhavnagar,Mahuva(Station Road) APMC,White,FAQ,1205,3005,2105
+25/12/2026,Odisha,Boudh,Boudh APMC,Other,Local,4500,5500,5000
+25/12/2026,Tamil Nadu,Coimbatore,Mettupalayam(Uzhavar Sandhai ),Bellary,Local,3500,3800,3650
+25/12/2026,Tamil Nadu,Ariyalur,Jeyankondam (Uzhavar Sandhai ),Bellary,Local,5000,5500,5250
+25/12/2026,Tamil Nadu,Coimbatore,RSPuram(Uzhavar Sandhai ),Bellary,Local,3400,3600,3500
+25/12/2026,Telangana,Siddipet,Siddipet(Rythu Bazar) ,Onion,Grade A,2400,3100,2700
+25/12/2026,Tamil Nadu,Cuddalore,Cuddalore(Uzhavar Sandhai ),Bellary,Local,4000,5000,4500
+25/12/2026,Madhya Pradesh,Ujjain,Ujjain APMC,Onion,Non-FAQ,888.31,1560.76,1560.76
+25/12/2026,Tamil Nadu,Thoothukudi,Tuticorin(Uzhavar Sandhai ),Bellary,Local,4500,5000,4750
+25/12/2026,Madhya Pradesh,Indore,Indore APMC,Onion-Organic,FAQ,1652,1652,1652
+25/12/2026,Madhya Pradesh,Khandwa,Khandwa APMC,Local,FAQ,800,1400,1200
+25/12/2026,Himachal Pradesh,Chamba,PMY Chamba,Onion,Medium,2500,3000,2750
+25/12/2026,Punjab,Tarntaran,Patti APMC,Other,Non-FAQ,0.01,0.01,0.01
+25/12/2026,Keralam,Kannur,Thalasserry Market,1st Sort,FAQ,3000,4000,3500
+25/12/2026,Keralam,Kollam,Anchal Market,Big,Local,7400,7400,7400
+25/12/2026,Rajasthan,Ganganagar,Sriganganagar (F&V) APMC,Onion,Grade B,1800,2200,2000
+25/12/2026,Tamil Nadu,Dindigul,Dindigul(Uzhavar Sandhai ),Bellary,Local,4000,4500,4250
+25/12/2026,Tamil Nadu,Dharmapuri,Karimangalam(Uzhavar Sandhai),Bellary,Local,3500,4000,3750
+25/12/2026,Tamil Nadu,Namakkal,Namakkal(Uzhavar Sandhai ),Bellary,Local,3500,3800,3650
+25/12/2026,Tamil Nadu,Namakkal,Paramathivelur(Uzhavar Sandhai ),Bellary,Local,4000,4800,4400
+25/12/2026,Tamil Nadu,Madurai,Palanganatham(Uzhavar Sandhai ),Bellary,Local,3500,4500,4000
+25/12/2026,Tamil Nadu,Madurai,Anna nagar(Uzhavar Sandhai ),Bellary,Local,4000,4600,4300
+25/12/2026,Tamil Nadu,Salem,Mettur(Uzhavar Sandhai ),Bellary,Local,4500,5000,4750
+25/12/2026,Tamil Nadu,Theni,Theni(Uzhavar Sandhai ),Bellary,Local,4000,4000,4000
+25/12/2026,Tamil Nadu,Tirunelveli,NGO Colony(Uzhavar Sandhai ),Bellary,Local,3500,4000,3750
+25/12/2026,Tamil Nadu,Thiruppur,Kangayam(Uzhavar Sandhai ),Bellary,Local,3000,3500,3250
+25/12/2026,Tamil Nadu,Tiruvarur,Muthupettai(Uzhavar Sandhai ),Bellary,Local,3000,3000,3000
+25/12/2026,Tamil Nadu,Thiruchirappalli,KKNagar(Uzhavar Sandhai ),Bellary,Local,4000,4600,4300
+25/12/2026,Tamil Nadu,Thiruchirappalli,Musiri(Uzhavar Sandhai ),Bellary,Local,2500,4000,3250
+25/12/2026,Tamil Nadu,Virudhunagar,Virudhunagar(Uzhavar Sandhai ),Bellary,Local,4500,5000,4750
+25/12/2026,Maharashtra,Ahilyanagar,APMC Parner,Red,Local,400,2300,1725
+25/12/2026,Telangana,Ranga Reddy,"Saroornagar,RBZ",Other,Medium,3500,3500,3500
+25/12/2026,Tamil Nadu,Villupuram,Tindivanam RM,Bellary,Local,5000,5000,5000
+25/12/2026,Tamil Nadu,Thirupathur,Thirupathur RM,Bellary,Local,4700,4700,4700
+25/12/2026,Maharashtra,Kolhapur,APMC Kolhapur,Other,Local,700,2800,2200
+25/12/2026,Punjab,Sangrur,Lehra Gaga APMC,Other,Grade A,2500,2500,2500
+25/12/2026,Maharashtra,Nashik,APMC Sinner ,Red,Local,500,1751,1575
+25/12/2026,West Bengal,North 24 Parganas,Barasat APMC,Other,FAQ,2500,2500,2500
+25/12/2026,Uttarakhand,Haridwar,Roorkee APMC,Other,Medium,4500,6500,5500
+25/12/2026,Odisha,Sonepur,Dungurapalli APMC,Other,Local,4000,4500,4500
+25/12/2026,Keralam,Kannur,Kannur Market,Onion,Grade A,3600,3800,3700
+25/12/2026,Tamil Nadu,Nagapattinam,Nagapattinam(Uzhavar Sandhai ),Bellary,Local,3900,4500,4200
+25/12/2026,Tamil Nadu,Thenkasi,Sankarankoil(Uzhavar Sandhai ),Bellary,Local,4000,5000,4500
+25/12/2026,Tamil Nadu,Thenkasi,Tenkasi(Uzhavar Sandhai ),Bellary,Local,4000,5000,4500
+25/12/2026,Tamil Nadu,Thanjavur,Kumbakonam (Uzhavar Sandhai ),Bellary,Local,3600,4800,4200
+25/12/2026,Tamil Nadu,The Nilgiris,Udhagamandalam(Uzhavar Sandhai ),Bellary,Local,3800,4200,4000
+25/12/2026,Tamil Nadu,Theni,Bodinayakanur(Uzhavar Sandhai ),Bellary,Local,4000,4000,4000
+25/12/2026,West Bengal,Medinipur(E),Tamluk (Medinipur E) APMC,Onion,FAQ,3200,3600,3400
+25/12/2026,Bihar,East Champaran/ Motihari,Raxaul APMC,1st Sort,Grade A,2800,3000,2900
+25/12/2026,Tamil Nadu,Virudhunagar,Kariyapatti(Uzhavar Sandhai ),Bellary,Local,4500,5000,4750
+25/12/2026,Tamil Nadu,Thiruvallur,Tiruvallur(Uzhavar Sandhai ),Bellary,Local,5000,5000,5000
+25/12/2026,Tamil Nadu,Salem,Vazhapadi(Uzhavar Sandhai),Bellary,Local,5600,6000,5800
+25/12/2026,Tamil Nadu,Pudukkottai,Aranthangi(Uzhavar Sandhai ),Bellary,Local,5000,6000,5500
+25/12/2026,Maharashtra,Pune,Pune(Pimpri) ,Local,Local,2000,2200,2100
+25/12/2026,Tamil Nadu,Karur,Kulithalai(Uzhavar Sandhai ),Bellary,Local,3000,4600,3800
+25/12/2026,Tamil Nadu,Thirupathur,Vaniyampadi(Uzhavar Sandhai ),Bellary,Local,5000,5000,5000
+25/12/2026,Punjab,Ludhiana,Sahnewal APMC,Onion,Grade A,3000,3000,3000
+25/12/2026,Tamil Nadu,Coimbatore,Vadavalli(Uzhavar Sandhai ),Bellary,Local,3200,3600,3400
+25/12/2026,Tamil Nadu,Erode,Gobichettipalayam(Uzhavar Sandhai ),Bellary,Local,4000,4500,4250
+25/12/2026,Tamil Nadu,Erode,Sampath Nagar(Uzhavar Sandhai ),Bellary,Local,4200,4600,4400
+25/12/2026,Tamil Nadu,Ramanathapuram,Ramanathapuram(Uzhavar Sandhai ),Bellary,Local,4500,5000,4750
+25/12/2026,Tamil Nadu,Ariyalur,Ariyalur(Uzhavar Sandhai),Bellary,Local,5000,5500,5250
+25/12/2026,Rajasthan,Bharatpur,Bayana APMC,Onion,Local,2400,2400,2400
+25/12/2026,Punjab,Gurdaspur,Dinanagar APMC,Other,Medium,2400,2600,2500
+25/12/2026,Punjab,Hoshiarpur,Tanda Urmur APMC,Other,Grade A,3000,3500,3200
+25/12/2026,Tamil Nadu,Coimbatore,Sundarapuram(Uzhavar Sandhai ),Bellary,Local,3400,3800,3600
+25/12/2026,Gujarat,Kheda,Nadiyad(Piplag) APMC,Onion,FAQ,2100,2500,2300
+25/12/2026,Tamil Nadu,Namakkal,Tiruchengode RM,Bellary,Local,4500,5000,4750
+25/12/2026,Tamil Nadu,Coimbatore,Pollachi(Uzhavar Sandhai ),Bellary,Local,3400,3800,3600
+25/12/2026,Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Onion,Grade A,3000,3000,3000
+25/12/2026,Tamil Nadu,Karur,Karur(Uzhavar Sandhai ),Bellary,Local,4000,4500,4250
+25/12/2026,Tamil Nadu,Coimbatore,Kurichi(Uzhavar Sandhai ),Bellary,Local,3400,3800,3600
+25/12/2026,Madhya Pradesh,Indore,Indore APMC,Onion,FAQ,575,1596,1594
+25/12/2026,Telangana,Hyderabad,Mahboob Manison APMC,1st Sort,Large,2200,2700,2500
+25/12/2026,Keralam,Kozhikode(Calicut),Mukkom Market,Onion,FAQ,5200,5600,5400
+25/12/2026,Haryana,Panipat,Madlauda APMC,Onion,FAQ,2000,2000,2000
+25/12/2026,Haryana,Sonipat,Ganaur APMC,Onion,FAQ,2500,3000,2800
+25/12/2026,Haryana,Panchkula,"New Grain Market , Panchkula APMC",Other,Grade A,5200,5500,5400
+25/12/2026,Rajasthan,Baran,Baran APMC,Other,Local,600,1200,800
+25/12/2026,Punjab,Ludhiana,Khanna APMC,Onion,Grade A,2200,2200,2200
+25/12/2026,Gujarat,Porbandar,Porbandar APMC,Other,Non-FAQ,1000,2000,1500
+25/12/2026,Tamil Nadu,Dindigul,Palani(Uzhavar Sandhai ),Bellary,Local,3500,4500,4000
+25/12/2026,Tamil Nadu,Kallakurichi,Sankarapuram(Uzhavar Sandhai ),Bellary,Local,5000,5000,5000
+25/12/2026,Tamil Nadu,Kancheepuram,Kundrathur(Uzhavar Sandhai ),Bellary,Local,3500,4000,3750
+25/12/2026,Tamil Nadu,Kancheepuram,Sunguvarchatram(Uzhavar Sandhai ),Bellary,Local,3500,4000,3750
+25/12/2026,Tamil Nadu,Krishnagiri,Denkanikottai(Uzhavar Sandhai ),Bellary,Local,3000,4000,3500
+25/12/2026,Tamil Nadu,Namakkal,Mohanur(Uzhavar Sandhai ),Bellary,Local,4400,5000,4700
+25/12/2026,Tamil Nadu,Namakkal,Rasipuram(Uzhavar Sandhai ),Bellary,Local,4500,5500,5000
+25/12/2026,Tamil Nadu,Perambalur,Perambalur(Uzhavar Sandhai ),Bellary,Local,3600,4000,3800
+25/12/2026,Tamil Nadu,Salem,Ammapet(Uzhavar Sandhai ),Bellary,Local,4000,5000,4500
+25/12/2026,Tamil Nadu,Salem,Sooramangalam(Uzhavar Sandhai ),Bellary,Local,4000,4500,4250
+25/12/2026,Tamil Nadu,Salem,Thammampatti (Uzhavar Sandhai ),Bellary,Local,4500,5000,4750
+25/12/2026,Tamil Nadu,Thiruvannamalai,Keelpennathur(Uzhavar Sandhai ),Bellary,Local,5000,5000,5000
+25/12/2026,Tamil Nadu,Dharmapuri,A.Jattihalli(Uzhavar Sandhai ),Bellary,Local,3400,3600,3500
+25/12/2026,Tamil Nadu,Salem,Hasthampatti(Uzhavar Sandhai ),Bellary,Local,4000,4500,4250
+25/12/2026,Tamil Nadu,Salem,Jalagandapuram(Uzhavar Sandhai ),Bellary,Local,4500,5000,4750
+25/12/2026,Tamil Nadu,Sivagangai,Singampunari(Uzhavar Sandhai ),Bellary,Local,4200,4600,4400
+25/12/2026,Tamil Nadu,Sivagangai,Tirupatthur(Uzhavar Sandhai ),Bellary,Local,5000,5500,5250
+25/12/2026,Tamil Nadu,Thanjavur,Pattukottai(Uzhavar Sandhai ),Bellary,Local,4000,6500,5250
+25/12/2026,Tamil Nadu,Thiruchirappalli,Manachanallur(Uzhavar Sandhai ),Bellary,Local,4000,5000,4500
+25/12/2026,Tamil Nadu,Virudhunagar,Thalavaipuram(Uzhavar Sandhai ),Bellary,Local,3600,4500,4050
+25/12/2026,Tamil Nadu,Vellore,Vellore RM,Bellary,Local,3000,3500,3250
+25/12/2026,Maharashtra,Nashik,APMC Yeola ,Red,Local,491,1740,1575
+25/12/2026,Uttar Pradesh,Jhansi,Mauranipur APMC,Other,FAQ,2000,2000,2000
+25/12/2026,Tamil Nadu,Madurai,Chokkikulam(Uzhavar Sandhai ),Bellary,Local,4000,4500,4250
+25/12/2026,Maharashtra,Nashik,APMC Pimpalgaon Baswant ,Pole,Local,650,2161,1650
+25/12/2026,Maharashtra,Pune,Pune(Khadiki) ,Local,Local,1000,3000,2000
+25/12/2026,Tamil Nadu,Erode,Thalavadi(Uzhavar Sandhai ),Bellary,Local,4400,4800,4600
+25/12/2026,Tamil Nadu,Krishnagiri,Krishnagiri(Uzhavar Sandhai ),Bellary,Local,3000,4000,3500
+25/12/2026,Tamil Nadu,Tiruvarur,Needamangalam(Uzhavar Sandhai ),Bellary,Local,3000,3000,3000
+25/12/2026,Bihar,Rohtas,Kochas (Balthari) APMC,Medium,Grade A,4687,4687,4687
+25/12/2026,Tamil Nadu,Virudhunagar,Aruppukottai(Uzhavar Sandhai ),Bellary,Local,4500,5000,4750
+25/12/2026,Tamil Nadu,Thiruvallur,Tiruthani(Uzhavar Sandhai ),Bellary,Local,5000,5000,5000
+25/12/2026,Uttar Pradesh,Bulandshahar,Buland Shahr APMC,Other,FAQ,1800,1800,1800
+25/12/2026,Uttar Pradesh,Chandauli,Chandoli APMC,Other,FAQ,1900,1900,1900
+25/12/2026,Tamil Nadu,Madurai,Melur(Uzhavar Sandhai ),Bellary,Local,4000,4500,4250
+25/12/2026,Tamil Nadu,Nagapattinam,Vedaranyam(Uzhavar Sandhai),Bellary,Local,4200,4500,4350
+25/12/2026,Madhya Pradesh,Badwani,Sendhwa(F&V) APMC,Red,Small,1100,1600,1400
+25/12/2026,Tamil Nadu,Chengalpet,Guduvancheri(Uzhavar Sandhai ),Bellary,Local,3500,4000,3750
+25/12/2026,Tamil Nadu,Thiruppur,Dharapuram(Uzhavar Sandhai ),Bellary,Local,4200,4600,4400
+25/12/2026,Bihar,Muzaffarpur,Bhagwanpur Mandi APMC,1st Sort,FAQ,2900,3200,3100
+25/12/2026,Tamil Nadu,Virudhunagar,Srivilliputhur(Uzhavar Sandhai ),Bellary,Local,3500,4000,3750
+25/12/2026,West Bengal,North 24 Parganas,Habra APMC,Onion,FAQ,3300,3400,3300
+25/12/2026,Haryana,Hissar,Barwala(Hisar) APMC,Onion,Local,2500,3000,2800
+25/12/2026,Tripura,South Tripura,Barpathari APMC,Other,Local,2900,3100,3000
+25/12/2026,West Bengal,Darjeeling,Siliguri APMC,Onion,FAQ,2500,2700,2600
+25/12/2026,Tamil Nadu,Mayiladuthurai,Mayiladuthurai(Uzhavar Sandhai ),Bellary,Local,3500,4000,3750
+25/12/2026,Tamil Nadu,Ramanathapuram,Paramakudi(Uzhavar Sandhai ),Bellary,Local,4800,5000,4900
+25/12/2026,Odisha,Dhenkanal,Hindol APMC,Other,Grade B,3500,4000,3800
+25/12/2026,West Bengal,Hooghly,Kalipur(Arambagh Krishak Bazar)APMC,Nasik,FAQ,2800,3000,3000
+25/12/2026,Tamil Nadu,Thiruvannamalai,Cheyyar(Uzhavar Sandhai ),Bellary,Local,4000,5000,4500
+25/12/2026,Punjab,Jalandhar,Goraya APMC,Other,Local,2700,2700,2700
+25/12/2026,Himachal Pradesh,Kangra,SMY Jaisinghpur,Other,FAQ,3000,3200,3100
+25/12/2026,Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,1st Sort,Grade A,3000,3000,3000
+25/12/2026,Gujarat,Rajkot,Rajkot(Veg.Sub Yard) APMC,Onion,FAQ,550,1525,1400
+25/12/2026,Odisha,Sonepur,Pandkital APMC,Other,Local,4200,4500,4500
+25/12/2026,Chandigarh,Chandigarh,Chandigarh (Grain/F&V) APMC,Onion,FAQ,800,2500,2300
+25/12/2026,Assam,Kamrup,Pamohi(Garchuk) APMC,Local,FAQ,3200,4000,3500
+25/12/2026,Madhya Pradesh,Indore,Indore APMC,Other,FAQ,1460,1679,1679
+25/12/2026,Madhya Pradesh,Indore,Indore APMC,Onion,Non-FAQ,427,1686,1440
+25/12/2026,Assam,Tinsukia,Tinsukia Market,Onion,FAQ,3000,3400,3200
+25/12/2026,Tamil Nadu,Pudukkottai,Karambakkudi(Uzhavar Sandhai ),Bellary,Local,5000,6000,5500
+25/12/2026,Tamil Nadu,Dharmapuri,Harur(Uzhavar Sandhai ),Bellary,Local,3500,4000,3750
+25/12/2026,Tamil Nadu,Krishnagiri,Kaveripattinam(Uzhavar Sandhai ),Bellary,Local,2500,3000,2750
+25/12/2026,Tamil Nadu,The Nilgiris,Gudalur(Uzhavar Sandhai ),Bellary,Local,3800,4200,4000
+25/12/2026,Haryana,Karnal,Tarori APMC,Other,Medium,2000,3500,3000
